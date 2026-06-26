@@ -1,0 +1,10 @@
+{
+  "name": "ptest-oom-build",
+  "version": "1.0.0",
+  "description": "Adversarial test: memory-heavy build + runtime that exceeds free-tier 512Mi",
+  "main": "server.js",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js"
+  }
+}
